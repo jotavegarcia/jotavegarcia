@@ -14,7 +14,7 @@
  
 <br>
  
-### Para acessar minhas redes me siga nas redes abaixo!
+### Para acessar minhas redes clique nos links abaixo!
  
 <div> 
   <a href="mailto:jvgarciacunha@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-c14438?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail" target="_blank"></a>
