@@ -1,22 +1,22 @@
-## Bem-vindo(a) ao perfil do JotaVê Garcia😁
+# Olá, eu sou o João Victor Garcia 👋
 
- <div>
-   <a href="https://github.com/jotavegarcia">
-   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jotavegarcia&theme=tokyonight" alt="Summary Cards" />
-  </a>
-</div>
-    
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
- 
-<br>
- 
-### Para acessar minhas redes clique nos links abaixo!
- 
-<div> 
-  <a href="mailto:jvgarciacunha@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-c14438?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail" target="_blank"></a>
- <a href="https://www.linkedin.com/in/joão-victor-garcia-867521300" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+Desenvolvedor **Front-end & UI** focado em criar interfaces limpas, acessíveis e responsivas, além de apoiar na organização e estruturação de dados para a web.
+
+- 🔭 Atualmente desenvolvendo portais web, landing pages e ajustes de layout/responsividade.
+- 💼 Disponível para **projetos freelancer** pontuais (noites e fins de semana).
+- 📍 Goiânia, GO — Brasil
+
+### 🛠️ Tecnologias e Ferramentas
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+
+### 📫 Contato
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-victor-garcia-dev/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jvgarciacunha@gmail.com)
+
